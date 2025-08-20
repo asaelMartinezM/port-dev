@@ -1,0 +1,51 @@
+<div class="login-fullContainer">
+    <div class="card-container col-md-6 mx-auto">
+        <div class="card-style">
+            <div class="text-center">
+                <!-- <div class="fw-bold">Entrar</div> -->
+                <i class="bi bi-person-circle" id="user-icon"></i>
+            </div>
+            <br/>
+            <div class="d-grid gap-4 col-md-12 mx-auto">
+                <div class="form-floating"> 
+                    <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                    <label for="floatingInput">Correo Electrónico</label>
+                </div>
+                <div class="form-floating">  
+                    <input type="password" class="form-control" id="eyeIcon" name="contrasena" placeholder="Contraseña">
+                    <label for="floatingInput">Contraseña</label>
+                    <span class="toggle-password"  (click)="togglePasswordVisibility()">
+                        <i id="eye-icon" class="bi bi-eye"></i>
+                    </span>
+                </div>
+            </div>
+            <br>
+            <div style="display: flex; justify-content:space-between;">
+                    <div class="form-check">
+                        <input class="form-check-input" style="background-color: rgb(232, 181, 115);"  type="checkbox" value="" id="flexCheckChecked" checked>
+                        <label class="form-check-label" for="flexCheckChecked">
+                        Recordar contraseña
+                        </label>
+                    </div>
+                    <div class="text" style="align-content:flex-end;" href="#">Olvidaste tu contraseña?</div>
+            </div>    
+            <br>
+            <div class="btn-group">
+                <div class="container-fluid px-4 text-center">
+                    <div class="row gx-5">
+                        <div class="col-md-6">
+                        <button class="login-button" (click)="showHeaderAfterAuthentication()" type="button">
+                            <p class="text-white bg-dark; lh-base">Entrar</p>
+                        </button>
+                        </div>
+                        <div class="col-md-6">
+                        <button class="login-button" (click)="showSinginView()" type="button">
+                            <p class="text-white bg-dark; lh-base" style="justify-content: center;">Registrarse</p>
+                        </button>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </div>
+
+</div>

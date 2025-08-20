@@ -1,0 +1,86 @@
+.header {
+    padding: 10px;
+    background-color: #6b3ea5;
+    color: white;
+}
+
+.static-head {
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    right: 0;
+}
+
+.imagen {
+    width: 80px;
+    height: 80px;
+}
+
+.botonIniciarSesion {
+    background-color: transparent;
+    border-color: transparent;
+    text-size-adjust: 20px;
+    font-size: medium;
+}
+
+.font-style {
+    color: white;
+    font-weight: bold;
+}
+
+.fondo {
+    width: 760px;
+    height: 101px;
+    /* background-image: url('gs.png'); */
+    /* background-size: cover; */
+}
+
+.nav-jus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search {
+    border: none;
+    outline: 0px;
+    width: 350px;
+    border-radius: 8px;
+}
+
+input[type=text]:focus {
+    border: none;
+    border-bottom: 1px solid rgb(214, 211, 211);
+}
+
+.list {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    cursor: pointer;
+}
+
+.list :hover {
+    background-color: rgb(248, 234, 226);
+}
+
+.nav-focus {
+    border-radius: 10px;
+}
+
+.nav-focus:hover {
+    background-color: rgb(224, 197, 181);
+}
+
+@media screen and (max-width: 990px) {
+    .hideLogo {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 990px) {
+    .nav-jus {
+        display: flex;
+        justify-content: left;
+        align-items: left;
+    }
+}

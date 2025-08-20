@@ -1,0 +1,51 @@
+<!-- <div class="container"> -->
+    <div class=""><br><br><br>
+        <div class="card-container col-md-6 mx-auto login-fullContainer">
+            <div class="card-style">
+                <div class="text-center">
+                    <div class="text-white bg-dark;">Entrar</div>
+                    <i class="bi bi-person-circle" id="user-icon"></i>
+                </div>
+                <br/>
+                <div class="d-grid gap-4 col-md-12 mx-auto">
+                    <div class="form-floating"> 
+                        <input type="text" class="form-control" id="floatingInputName" placeholder="nombre">
+                        <label for="floatingInput">Nombre</label>
+                    </div>
+                    <div class="form-floating"> 
+                        <input type="email" class="form-control" id="floatingInputEmail" placeholder="name@example.com">
+                        <label for="floatingInput">Correo Electrónico</label>
+                    </div>
+                    <div class="form-floating">  
+                        <input type="password" class="form-control" id="eyeIconPassword" name="contrasena" placeholder="Contraseña">
+                        <label>Contraseña</label>
+                        <span class="toggle-password"  (click)="eyeIconToggle()">
+                            <i *ngIf="firstEye" id="eye-icon" class="bi bi-eye"></i>
+                            <i *ngIf="!firstEye" id="eye-icon" class="bi bi-eye-fill"></i>
+                        </span>
+                    </div>
+                    <div class="form-floating">  
+                        <input type="password" class="form-control" id="eyeIconConfirmation" name="contrasena" placeholder="Contraseña">
+                        <label>Confirmar contraseña</label>
+                        <span class="toggle-password"  (click)="eyeIconToggleConfirmation()">
+                            <i *ngIf="secondEye" id="eye-icon" class="bi bi-eye"></i>
+                            <i *ngIf="!secondEye" id="eye-icon" class="bi bi-eye-fill"></i>
+                        </span>
+                    </div>
+                </div>
+                <br>
+                <br>
+                <div class="container-button" style="justify-content: center;">
+                    <div class="row" style="background-color: blue;" style="justify-content: center;">
+                        <div class="col-md-12">
+                            <button class="singin-button"  type="button" (click)="showLoginView()">
+                                <p class="text-white bg-dark; lh-base">Registrarse</p>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- </div> -->
+

@@ -1,0 +1,43 @@
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    /* Allow cards to wrap to the next line */
+    justify-content: space-around;
+    /* Distribute cards evenly */
+    gap: 50px;
+    /* Spacing between cards */
+}
+
+.cardStyle {
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0px 1px 0px 0px gray;
+    cursor: pointer;
+    border: solid 1px #e9ecef;
+    width: fit-content;
+}
+
+.cardStyle:hover {
+    opacity: 0.8;
+}
+
+.zoom {
+    transition: transform .2s;
+    max-width: 200px;
+    max-height: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+.zoom:hover {
+    transform: scale(0.9);
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 50px;
+    /* Increase spacing to 20px */
+    justify-content: space-around;
+    /* Distribute cards evenly */
+}

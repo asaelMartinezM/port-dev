@@ -1,0 +1,78 @@
+<br>
+<div class="container">
+    <!-- <div class="row"> -->
+    <div style="display: flex;">
+        <div class="col-md-9">
+            <div class="card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-7">
+                        <div class="row" style="display: flex;">
+                            <div class="col-md-3">
+                                <ul class="nav flex-column card-column">
+                                    <li class="nav-item" *ngFor="let img of product.imgProd">
+                                        <img src="{{ img.urlImg }}" class="img-fluid rounded-start zoom" alt="..." (click)="changeImg(img.urlImg)">
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-9 img-prod">
+                                <img src="{{ urlImg }}" class="img-fluid rounded-start" alt="...">
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="card-body">
+                            <h4 class="card-title">{{ product.descripcion }}</h4>
+                            <p class="text-body-secondary" style="font-size: 12px;">Marca: {{ product.marca }}</p>
+                            <hr style="opacity: 0.1;">
+                            <h3 class="card-title">$ {{ product.precio }}</h3>
+                            <p class="text-body-secondary" style="font-size: 12px;">IVA incluido</p>
+                            <hr style="opacity: 0.1;">
+                            <p class="card-text">Características principales</p>
+                            <p class="card-text" style="font-size: 12px;" *ngFor="let caracteristica of product.caracteristicasPrincipales"><small class="text-body-secondary"><b>-</b> {{ caracteristica.descripcion }}</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                    <h6 class="card-title" style="color: rgb(255 82 0);">Disponible</h6>
+                    <p class="text-body-secondary" style="font-size: 11px;">Stock en existencia</p>
+                    <h6 class="card-title">Cantidad</h6>
+                    <div style="display: flex; font-size: 20px;">
+                        <div style="transform: scaleX(-1); color: rgb(255 82 0); cursor: pointer;">
+                            <i class="bi bi-node-minus" (click)="subtractCantidad()" [ngClass]="{'disabled-btn': disablebSubtractCantidad }"></i>
+                        </div>
+                        <p class="card-text" style="padding: 0px 35px 0px 35px;"> {{ cantidad }}</p>
+                        <span style="color: rgb(255 82 0); cursor: pointer;">
+                            <i class="bi bi-node-plus" (click)="plusCantidad()" [ngClass]="{'disabled-btn': disablebPlusCantidad }"></i>
+                        </span>
+                    </div>
+                    <div style="display: flex;">
+                        <span style="padding: 2px;">
+                            <i class="bi bi-airplane"></i>
+                        </span>
+                        <h6 class="card-title" style="padding: 2px;">Entrega: </h6>
+                    </div>
+                    <p class="card-text" style="font-size: 13px;">Envío sin costo</p>
+                    <br>
+                    <div>
+                        <button type="button" class="btn btn-dark" style="width: 100%; margin-bottom: 5px;">Comprar</button><br>
+                        <button type="button" class="btn btn-dark" style="width: 100%;">Agregar al carrito</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- </div> -->
+</div>
+
+<br><br>
+<app-similar-product (idEvent)="reciveId($event)"></app-similar-product>

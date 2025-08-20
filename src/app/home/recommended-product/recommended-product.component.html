@@ -1,0 +1,65 @@
+<div class="container">
+    <p style="font-size:30px;">Elegidos para ti</p>
+    <hr style="color: rgb(255 82 0); border: solid 2px;">
+</div>
+<!-- CARRUSEL DE CARDS -->
+<div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <div class="card-container">
+                <div class="card-grid">
+                    <div class="card cardStyle" *ngFor="let card of firstCarouselList; let i = index" (click)="routerProduct(i)">
+                        <div class="container">
+                            <img src=" {{ card.imagen }}" class="card-img-top zoom" alt="...">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">{{ card.descripcion}}</p><br>
+                            <p style="font-size: 18px;"><b>$ {{ card.precio}}</b></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <div class="card-container">
+                <div class="card-grid">
+                    <div class="card cardStyle" *ngFor="let card of secondCarouselList; let i = index" (click)="routerProduct(i)">
+                        <div class="container">
+                            <img src=" {{ card.imagen }}" class="card-img-top zoom" alt="...">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">{{ card.descripcion}}</p><br>
+                            <p style="font-size: 18px;"><b>$ {{ card.precio}}</b></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <div class="card-container">
+                <div class="card-grid">
+                    <div class="card cardStyle" *ngFor="let card of thirdCarouselList; let i = index" (click)="routerProduct(i)">
+                        <div class="container">
+                            <img src=" {{ card.imagen }}" class="card-img-top zoom" alt="...">
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">{{ card.descripcion}}</p><br>
+                            <p style="font-size: 18px;"><b>$ {{ card.precio}}</b></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button class="carousel-control-prev" style="width: 0%;" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span>
+        <i class="bi bi-arrow-left-circle" style="color: rgb(255 82 0); font-size: 55px;"></i>
+        </span>
+    </button>
+    <button class="carousel-control-next" style="width: 0%;" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span>
+        <i class="bi bi-arrow-right-circle" style="color: rgb(255 82 0); font-size: 55px;"></i>
+    </span>
+    </button>
+</div>
+<!-- FIN CARRUSEL CARDS -->
